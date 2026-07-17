@@ -1,0 +1,27 @@
+[build-system]
+requires = []
+build-backend = "build_backend"
+backend-path = ["."]
+
+[project]
+name = "codexrec"
+version = "0.1.0"
+description = "Linux-first PTY recorder for named interactive terminal sessions"
+readme = "README.md"
+requires-python = ">=3.11"
+license = {text = "MIT"}
+authors = [
+  {name = "MindMirror"}
+]
+dependencies = []
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=7.4",
+]
+
+[project.scripts]
+codexrec = "codexrec.cli:main"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
